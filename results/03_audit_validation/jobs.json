@@ -1,0 +1,90 @@
+[
+ {
+  "run": "hkoff_official__resnet50__f0",
+  "protocol": "hkoff_official",
+  "model": "resnet50",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvsupp/splits/hkoff_official_fold0.csv",
+  "classes_json": "/kaggle/working/kvsupp/splits/hk23_classes.json",
+  "cache_file": "/kaggle/working/kvsupp/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hkoff_official__dinov2_s14_lora__f0",
+  "protocol": "hkoff_official",
+  "model": "dinov2_s14_lora",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvsupp/splits/hkoff_official_fold0.csv",
+  "classes_json": "/kaggle/working/kvsupp/splits/hk23_classes.json",
+  "cache_file": "/kaggle/working/kvsupp/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hkoff_dedup__resnet50__f0",
+  "protocol": "hkoff_dedup",
+  "model": "resnet50",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvsupp/splits/hkoff_dedup_fold0.csv",
+  "classes_json": "/kaggle/working/kvsupp/splits/hk23_classes.json",
+  "cache_file": "/kaggle/working/kvsupp/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hkoff_dedup__dinov2_s14_lora__f0",
+  "protocol": "hkoff_dedup",
+  "model": "dinov2_s14_lora",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvsupp/splits/hkoff_dedup_fold0.csv",
+  "classes_json": "/kaggle/working/kvsupp/splits/hk23_classes.json",
+  "cache_file": "/kaggle/working/kvsupp/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hkoff_official__resnet50__f1",
+  "protocol": "hkoff_official",
+  "model": "resnet50",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvsupp/splits/hkoff_official_fold1.csv",
+  "classes_json": "/kaggle/working/kvsupp/splits/hk23_classes.json",
+  "cache_file": "/kaggle/working/kvsupp/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hkoff_official__dinov2_s14_lora__f1",
+  "protocol": "hkoff_official",
+  "model": "dinov2_s14_lora",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvsupp/splits/hkoff_official_fold1.csv",
+  "classes_json": "/kaggle/working/kvsupp/splits/hk23_classes.json",
+  "cache_file": "/kaggle/working/kvsupp/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hkoff_dedup__resnet50__f1",
+  "protocol": "hkoff_dedup",
+  "model": "resnet50",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvsupp/splits/hkoff_dedup_fold1.csv",
+  "classes_json": "/kaggle/working/kvsupp/splits/hk23_classes.json",
+  "cache_file": "/kaggle/working/kvsupp/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hkoff_dedup__dinov2_s14_lora__f1",
+  "protocol": "hkoff_dedup",
+  "model": "dinov2_s14_lora",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvsupp/splits/hkoff_dedup_fold1.csv",
+  "classes_json": "/kaggle/working/kvsupp/splits/hk23_classes.json",
+  "cache_file": "/kaggle/working/kvsupp/cache/images_256.npy",
+  "external": {}
+ }
+]

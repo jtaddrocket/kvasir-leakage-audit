@@ -1,0 +1,700 @@
+/usr/bin/python3 /kaggle/working/ssr_leak/src/ssr_run.py --repo /kaggle/working/ssr_leak/SSR_ALC --script train_kvasir.py --engine engine.engine_kvasir_no_un --dump_preds /kaggle/working/ssr_leak/preds/C1_kvasir_f4.csv -- --config /kaggle/working/ssr_leak/configs/kvasir_C1.yaml --data_path /kaggle/working/ssr_leak/dataset/kvasir --split_csv /kaggle/working/ssr_leak/SSR_ALC/splits/kvasir_v2_10fold.csv --folds 4 --checkpoints_dir /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4 --aes convAE --num_workers 4
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796921726.271610   36999 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+----------------- Options ---------------
+                    ae_lr: 0.0001
+                      aes: ['convAE']
+                    alpha: 1
+                     beta: 10
+          checkpoints_dir: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4
+                    cl_lr: 0.0001
+          classifier_name: simpleNN
+                   config: /kaggle/working/ssr_leak/configs/kvasir_C1.yaml
+                data_path: /kaggle/working/ssr_leak/dataset/kvasir
+                   device: cuda
+                   epochs: 100
+            extra_img_dir: None
+              extra_img_n: 0
+               extra_seed: 123
+                    folds: [4]
+                    gamma: 5
+                  isTrain: True
+             l_batch_size: 32
+              labeled_dir: labeled
+                     name: kvasir
+                num_folds: 10
+              num_workers: 4
+                 patience: 20
+            pretrained_ae: {'convAE': '/kaggle/working/ssr_leak/ckpt/C0_exp4_pretrain/EXP_4/0/simpleNN_convAE/fold_2/model_weights/AE_100_epochs_2fold.pth'}
+              save_models: False
+                     seed: 42
+        smote_k_neighbors: 2
+               smote_seed: 42
+                split_csv: /kaggle/working/ssr_leak/SSR_ALC/splits/kvasir_v2_10fold.csv
+                   trials: 0
+        u_test_batch_size: 64
+            u_test_subdir: test
+       u_train_batch_size: 256
+           u_train_subdir: train
+         u_val_batch_size: 64
+             u_val_subdir: val
+            unlabeled_dir: unlabeled
+             weight_decay: 1e-05
+----------------- End -------------------
+
+
+[36m[INFO] Fold 4[0m
+
+[INFO] Training samples per class:
+  dyed-lifted-polyps: 720
+  dyed-resection-margins: 720
+  esophagitis: 720
+  normal-cecum: 720
+  normal-pylorus: 720
+  normal-z-line: 720
+  polyps: 720
+  ulcerative-colitis: 720
+
+[INFO] Validation/Test samples per class:
+  dyed-lifted-polyps: 180
+  dyed-resection-margins: 180
+  esophagitis: 180
+  normal-cecum: 180
+  normal-pylorus: 180
+  normal-z-line: 180
+  polyps: 180
+  ulcerative-colitis: 180
+[INFO] kvasir: simpleNN_convAE | init from /kaggle/working/ssr_leak/ckpt/C0_exp4_pretrain/EXP_4/0/simpleNN_convAE/fold_2/model_weights/AE_100_epochs_2fold.pth
+[INFO] /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE doesn't exist, creating it...
+[INFO] /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/training_progress doesn't exist, creating it...
+[INFO] /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights doesn't exist, creating it...
+  0%|          | 0/100 [00:00<?, ?it/s][0mEpoch: 1
+	|AE_train_loss: 0.0216 | AE_val_loss: 0.0203
+[0mEpoch: 1
+	|train_loss: 1.8424
+	|train_acc: 0.3589 | train_f1: 0.3589 | train_auroc: 0.7098 | train_precision: 0.3589 | train_recall: 0.3589
+	|val_loss: 1.1524 
+	|val_acc: 0.7188 | val_f1: 0.7188 | val_auroc: 0.9655 | val_precision: 0.7188 | val_recall: 0.7188
+[32mAE Val Loss Improved (inf ---> 0.0203)
+[0m
+[32mCL val Accuracy Improved (-inf ---> 0.7188)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+  1%|          | 1/100 [02:12<3:39:13, 132.87s/it][0mEpoch: 2
+	|AE_train_loss: 0.0165 | AE_val_loss: 0.0173
+[0mEpoch: 2
+	|train_loss: 1.7653
+	|train_acc: 0.4005 | train_f1: 0.4005 | train_auroc: 0.7287 | train_precision: 0.4005 | train_recall: 0.4005
+	|val_loss: 1.0597 
+	|val_acc: 0.7396 | val_f1: 0.7396 | val_auroc: 0.9695 | val_precision: 0.7396 | val_recall: 0.7396
+[32mAE Val Loss Improved (0.0203 ---> 0.0173)
+[0m
+[32mCL val Accuracy Improved (0.7188 ---> 0.7396)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+  2%|▏         | 2/100 [04:21<3:33:06, 130.48s/it][0mEpoch: 3
+	|AE_train_loss: 0.0146 | AE_val_loss: 0.0158
+[0mEpoch: 3
+	|train_loss: 1.7404
+	|train_acc: 0.4149 | train_f1: 0.4149 | train_auroc: 0.7356 | train_precision: 0.4149 | train_recall: 0.4149
+	|val_loss: 1.1250 
+	|val_acc: 0.7181 | val_f1: 0.7181 | val_auroc: 0.9688 | val_precision: 0.7181 | val_recall: 0.7181
+[32mAE Val Loss Improved (0.0173 ---> 0.0158)
+[0m
+  3%|▎         | 3/100 [06:31<3:30:39, 130.30s/it][0mEpoch: 4
+	|AE_train_loss: 0.0138 | AE_val_loss: 0.0153
+[0mEpoch: 4
+	|train_loss: 1.7285
+	|train_acc: 0.4186 | train_f1: 0.4186 | train_auroc: 0.7385 | train_precision: 0.4186 | train_recall: 0.4186
+	|val_loss: 1.0638 
+	|val_acc: 0.7521 | val_f1: 0.7521 | val_auroc: 0.9715 | val_precision: 0.7521 | val_recall: 0.7521
+[32mAE Val Loss Improved (0.0158 ---> 0.0153)
+[0m
+[32mCL val Accuracy Improved (0.7396 ---> 0.7521)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+  4%|▍         | 4/100 [08:43<3:29:14, 130.78s/it][0mEpoch: 5
+	|AE_train_loss: 0.0132 | AE_val_loss: 0.0154
+[0mEpoch: 5
+	|train_loss: 1.7400
+	|train_acc: 0.4161 | train_f1: 0.4161 | train_auroc: 0.7327 | train_precision: 0.4161 | train_recall: 0.4161
+	|val_loss: 0.9979 
+	|val_acc: 0.7757 | val_f1: 0.7757 | val_auroc: 0.9739 | val_precision: 0.7757 | val_recall: 0.7757
+[32mCL val Accuracy Improved (0.7521 ---> 0.7757)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+  5%|▌         | 5/100 [10:37<3:17:34, 124.79s/it][0mEpoch: 6
+	|AE_train_loss: 0.0126 | AE_val_loss: 0.0139
+[0mEpoch: 6
+	|train_loss: 1.7187
+	|train_acc: 0.4319 | train_f1: 0.4319 | train_auroc: 0.7380 | train_precision: 0.4319 | train_recall: 0.4319
+	|val_loss: 1.0420 
+	|val_acc: 0.7792 | val_f1: 0.7792 | val_auroc: 0.9768 | val_precision: 0.7792 | val_recall: 0.7792
+[32mAE Val Loss Improved (0.0153 ---> 0.0139)
+[0m
+[32mCL val Accuracy Improved (0.7757 ---> 0.7792)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+  6%|▌         | 6/100 [12:46<3:18:02, 126.41s/it][0mEpoch: 7
+	|AE_train_loss: 0.0122 | AE_val_loss: 0.0133
+[0mEpoch: 7
+	|train_loss: 1.7279
+	|train_acc: 0.4248 | train_f1: 0.4248 | train_auroc: 0.7355 | train_precision: 0.4248 | train_recall: 0.4248
+	|val_loss: 1.0713 
+	|val_acc: 0.7319 | val_f1: 0.7319 | val_auroc: 0.9729 | val_precision: 0.7319 | val_recall: 0.7319
+[32mAE Val Loss Improved (0.0139 ---> 0.0133)
+[0m
+  7%|▋         | 7/100 [14:57<3:17:55, 127.69s/it][0mEpoch: 8
+	|AE_train_loss: 0.0119 | AE_val_loss: 0.0133
+[0mEpoch: 8
+	|train_loss: 1.7232
+	|train_acc: 0.4352 | train_f1: 0.4352 | train_auroc: 0.7359 | train_precision: 0.4352 | train_recall: 0.4352
+	|val_loss: 1.0706 
+	|val_acc: 0.7382 | val_f1: 0.7382 | val_auroc: 0.9740 | val_precision: 0.7382 | val_recall: 0.7382
+[32mAE Val Loss Improved (0.0133 ---> 0.0133)
+[0m
+  8%|▊         | 8/100 [17:05<3:15:57, 127.79s/it][0mEpoch: 9
+	|AE_train_loss: 0.0114 | AE_val_loss: 0.0130
+[0mEpoch: 9
+	|train_loss: 1.7262
+	|train_acc: 0.4299 | train_f1: 0.4299 | train_auroc: 0.7341 | train_precision: 0.4299 | train_recall: 0.4299
+	|val_loss: 1.0435 
+	|val_acc: 0.7576 | val_f1: 0.7576 | val_auroc: 0.9745 | val_precision: 0.7576 | val_recall: 0.7576
+[32mAE Val Loss Improved (0.0133 ---> 0.0130)
+[0m
+  9%|▉         | 9/100 [19:13<3:13:50, 127.80s/it][0mEpoch: 10
+	|AE_train_loss: 0.0112 | AE_val_loss: 0.0131
+[0mEpoch: 10
+	|train_loss: 1.7152
+	|train_acc: 0.4325 | train_f1: 0.4325 | train_auroc: 0.7412 | train_precision: 0.4325 | train_recall: 0.4325
+	|val_loss: 1.0263 
+	|val_acc: 0.7639 | val_f1: 0.7639 | val_auroc: 0.9754 | val_precision: 0.7639 | val_recall: 0.7639
+ 10%|█         | 10/100 [21:06<3:04:47, 123.20s/it][0mEpoch: 11
+	|AE_train_loss: 0.0111 | AE_val_loss: 0.0119
+[0mEpoch: 11
+	|train_loss: 1.7273
+	|train_acc: 0.4396 | train_f1: 0.4396 | train_auroc: 0.7338 | train_precision: 0.4396 | train_recall: 0.4396
+	|val_loss: 1.0532 
+	|val_acc: 0.7486 | val_f1: 0.7486 | val_auroc: 0.9751 | val_precision: 0.7486 | val_recall: 0.7486
+[32mAE Val Loss Improved (0.0130 ---> 0.0119)
+[0m
+ 11%|█         | 11/100 [23:14<3:05:13, 124.87s/it][0mEpoch: 12
+	|AE_train_loss: 0.0108 | AE_val_loss: 0.0117
+[0mEpoch: 12
+	|train_loss: 1.6843
+	|train_acc: 0.4477 | train_f1: 0.4477 | train_auroc: 0.7500 | train_precision: 0.4477 | train_recall: 0.4477
+	|val_loss: 1.0261 
+	|val_acc: 0.7625 | val_f1: 0.7625 | val_auroc: 0.9761 | val_precision: 0.7625 | val_recall: 0.7625
+[32mAE Val Loss Improved (0.0119 ---> 0.0117)
+[0m
+ 12%|█▏        | 12/100 [25:26<3:06:13, 126.97s/it][0mEpoch: 13
+	|AE_train_loss: 0.0105 | AE_val_loss: 0.0115
+[0mEpoch: 13
+	|train_loss: 1.7033
+	|train_acc: 0.4490 | train_f1: 0.4490 | train_auroc: 0.7405 | train_precision: 0.4490 | train_recall: 0.4490
+	|val_loss: 1.0420 
+	|val_acc: 0.7632 | val_f1: 0.7632 | val_auroc: 0.9754 | val_precision: 0.7632 | val_recall: 0.7632
+[32mAE Val Loss Improved (0.0117 ---> 0.0115)
+[0m
+ 13%|█▎        | 13/100 [27:35<3:05:12, 127.72s/it][0mEpoch: 14
+	|AE_train_loss: 0.0104 | AE_val_loss: 0.0116
+[0mEpoch: 14
+	|train_loss: 1.7040
+	|train_acc: 0.4467 | train_f1: 0.4467 | train_auroc: 0.7413 | train_precision: 0.4467 | train_recall: 0.4467
+	|val_loss: 0.9921 
+	|val_acc: 0.7694 | val_f1: 0.7694 | val_auroc: 0.9764 | val_precision: 0.7694 | val_recall: 0.7694
+ 14%|█▍        | 14/100 [29:27<2:56:03, 122.83s/it][0mEpoch: 15
+	|AE_train_loss: 0.0103 | AE_val_loss: 0.0116
+[0mEpoch: 15
+	|train_loss: 1.7012
+	|train_acc: 0.4477 | train_f1: 0.4477 | train_auroc: 0.7420 | train_precision: 0.4477 | train_recall: 0.4477
+	|val_loss: 1.0173 
+	|val_acc: 0.7417 | val_f1: 0.7417 | val_auroc: 0.9768 | val_precision: 0.7417 | val_recall: 0.7417
+ 15%|█▌        | 15/100 [31:16<2:47:57, 118.56s/it][0mEpoch: 16
+	|AE_train_loss: 0.0100 | AE_val_loss: 0.0114
+[0mEpoch: 16
+	|train_loss: 1.7025
+	|train_acc: 0.4490 | train_f1: 0.4490 | train_auroc: 0.7400 | train_precision: 0.4490 | train_recall: 0.4490
+	|val_loss: 1.0015 
+	|val_acc: 0.7757 | val_f1: 0.7757 | val_auroc: 0.9788 | val_precision: 0.7757 | val_recall: 0.7757
+[32mAE Val Loss Improved (0.0115 ---> 0.0114)
+[0m
+ 16%|█▌        | 16/100 [33:23<2:49:50, 121.31s/it][0mEpoch: 17
+	|AE_train_loss: 0.0100 | AE_val_loss: 0.0113
+[0mEpoch: 17
+	|train_loss: 1.7225
+	|train_acc: 0.4377 | train_f1: 0.4377 | train_auroc: 0.7343 | train_precision: 0.4377 | train_recall: 0.4377
+	|val_loss: 0.9972 
+	|val_acc: 0.7931 | val_f1: 0.7931 | val_auroc: 0.9794 | val_precision: 0.7931 | val_recall: 0.7931
+[32mAE Val Loss Improved (0.0114 ---> 0.0113)
+[0m
+[32mCL val Accuracy Improved (0.7792 ---> 0.7931)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+ 17%|█▋        | 17/100 [35:33<2:51:22, 123.89s/it][0mEpoch: 18
+	|AE_train_loss: 0.0099 | AE_val_loss: 0.0114
+[0mEpoch: 18
+	|train_loss: 1.7133
+	|train_acc: 0.4398 | train_f1: 0.4398 | train_auroc: 0.7374 | train_precision: 0.4398 | train_recall: 0.4398
+	|val_loss: 1.0155 
+	|val_acc: 0.7937 | val_f1: 0.7937 | val_auroc: 0.9796 | val_precision: 0.7937 | val_recall: 0.7937
+[32mCL val Accuracy Improved (0.7931 ---> 0.7937)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+ 18%|█▊        | 18/100 [37:24<2:43:47, 119.85s/it][0mEpoch: 19
+	|AE_train_loss: 0.0098 | AE_val_loss: 0.0107
+[0mEpoch: 19
+	|train_loss: 1.7020
+	|train_acc: 0.4503 | train_f1: 0.4503 | train_auroc: 0.7398 | train_precision: 0.4503 | train_recall: 0.4503
+	|val_loss: 0.9869 
+	|val_acc: 0.7826 | val_f1: 0.7826 | val_auroc: 0.9783 | val_precision: 0.7826 | val_recall: 0.7826
+[32mAE Val Loss Improved (0.0113 ---> 0.0107)
+[0m
+ 19%|█▉        | 19/100 [39:07<2:35:04, 114.87s/it][0mEpoch: 20
+	|AE_train_loss: 0.0097 | AE_val_loss: 0.0110
+[0mEpoch: 20
+	|train_loss: 1.6811
+	|train_acc: 0.4542 | train_f1: 0.4542 | train_auroc: 0.7448 | train_precision: 0.4542 | train_recall: 0.4542
+	|val_loss: 1.0006 
+	|val_acc: 0.7812 | val_f1: 0.7812 | val_auroc: 0.9781 | val_precision: 0.7812 | val_recall: 0.7812
+ 20%|██        | 20/100 [40:54<2:29:54, 112.44s/it][0mEpoch: 21
+	|AE_train_loss: 0.0096 | AE_val_loss: 0.0110
+[0mEpoch: 21
+	|train_loss: 1.6910
+	|train_acc: 0.4535 | train_f1: 0.4535 | train_auroc: 0.7437 | train_precision: 0.4535 | train_recall: 0.4535
+	|val_loss: 0.9714 
+	|val_acc: 0.7868 | val_f1: 0.7868 | val_auroc: 0.9792 | val_precision: 0.7868 | val_recall: 0.7868
+ 21%|██        | 21/100 [42:44<2:27:18, 111.88s/it][0mEpoch: 22
+	|AE_train_loss: 0.0096 | AE_val_loss: 0.0107
+[0mEpoch: 22
+	|train_loss: 1.6826
+	|train_acc: 0.4628 | train_f1: 0.4628 | train_auroc: 0.7436 | train_precision: 0.4628 | train_recall: 0.4628
+	|val_loss: 0.9376 
+	|val_acc: 0.7715 | val_f1: 0.7715 | val_auroc: 0.9760 | val_precision: 0.7715 | val_recall: 0.7715
+[32mAE Val Loss Improved (0.0107 ---> 0.0107)
+[0m
+ 22%|██▏       | 22/100 [44:55<2:32:37, 117.40s/it][0mEpoch: 23
+	|AE_train_loss: 0.0094 | AE_val_loss: 0.0106
+[0mEpoch: 23
+	|train_loss: 1.6842
+	|train_acc: 0.4531 | train_f1: 0.4531 | train_auroc: 0.7481 | train_precision: 0.4531 | train_recall: 0.4531
+	|val_loss: 0.9856 
+	|val_acc: 0.7979 | val_f1: 0.7979 | val_auroc: 0.9794 | val_precision: 0.7979 | val_recall: 0.7979
+[32mAE Val Loss Improved (0.0107 ---> 0.0106)
+[0m
+[32mCL val Accuracy Improved (0.7937 ---> 0.7979)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+ 23%|██▎       | 23/100 [47:06<2:35:56, 121.51s/it][0mEpoch: 24
+	|AE_train_loss: 0.0094 | AE_val_loss: 0.0105
+[0mEpoch: 24
+	|train_loss: 1.7171
+	|train_acc: 0.4470 | train_f1: 0.4470 | train_auroc: 0.7352 | train_precision: 0.4470 | train_recall: 0.4470
+	|val_loss: 0.9673 
+	|val_acc: 0.8035 | val_f1: 0.8035 | val_auroc: 0.9798 | val_precision: 0.8035 | val_recall: 0.8035
+[32mAE Val Loss Improved (0.0106 ---> 0.0105)
+[0m
+[32mCL val Accuracy Improved (0.7979 ---> 0.8035)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+ 24%|██▍       | 24/100 [49:15<2:36:47, 123.78s/it][0mEpoch: 25
+	|AE_train_loss: 0.0094 | AE_val_loss: 0.0106
+[0mEpoch: 25
+	|train_loss: 1.7048
+	|train_acc: 0.4566 | train_f1: 0.4566 | train_auroc: 0.7377 | train_precision: 0.4566 | train_recall: 0.4566
+	|val_loss: 0.9946 
+	|val_acc: 0.7840 | val_f1: 0.7840 | val_auroc: 0.9801 | val_precision: 0.7840 | val_recall: 0.7840
+ 25%|██▌       | 25/100 [51:03<2:28:46, 119.02s/it][0mEpoch: 26
+	|AE_train_loss: 0.0094 | AE_val_loss: 0.0106
+[0mEpoch: 26
+	|train_loss: 1.6868
+	|train_acc: 0.4547 | train_f1: 0.4547 | train_auroc: 0.7453 | train_precision: 0.4547 | train_recall: 0.4547
+	|val_loss: 1.0156 
+	|val_acc: 0.7799 | val_f1: 0.7799 | val_auroc: 0.9792 | val_precision: 0.7799 | val_recall: 0.7799
+ 26%|██▌       | 26/100 [52:51<2:22:50, 115.82s/it][0mEpoch: 27
+	|AE_train_loss: 0.0092 | AE_val_loss: 0.0104
+[0mEpoch: 27
+	|train_loss: 1.6737
+	|train_acc: 0.4639 | train_f1: 0.4639 | train_auroc: 0.7491 | train_precision: 0.4639 | train_recall: 0.4639
+	|val_loss: 0.9273 
+	|val_acc: 0.8035 | val_f1: 0.8035 | val_auroc: 0.9809 | val_precision: 0.8035 | val_recall: 0.8035
+[32mAE Val Loss Improved (0.0105 ---> 0.0104)
+[0m
+ 27%|██▋       | 27/100 [54:58<2:25:02, 119.21s/it][0mEpoch: 28
+	|AE_train_loss: 0.0090 | AE_val_loss: 0.0102
+[0mEpoch: 28
+	|train_loss: 1.6758
+	|train_acc: 0.4639 | train_f1: 0.4639 | train_auroc: 0.7493 | train_precision: 0.4639 | train_recall: 0.4639
+	|val_loss: 1.0129 
+	|val_acc: 0.7764 | val_f1: 0.7764 | val_auroc: 0.9810 | val_precision: 0.7764 | val_recall: 0.7764
+[32mAE Val Loss Improved (0.0104 ---> 0.0102)
+[0m
+ 28%|██▊       | 28/100 [57:04<2:25:27, 121.22s/it][0mEpoch: 29
+	|AE_train_loss: 0.0091 | AE_val_loss: 0.0103
+[0mEpoch: 29
+	|train_loss: 1.6988
+	|train_acc: 0.4552 | train_f1: 0.4552 | train_auroc: 0.7388 | train_precision: 0.4552 | train_recall: 0.4552
+	|val_loss: 0.9924 
+	|val_acc: 0.7688 | val_f1: 0.7688 | val_auroc: 0.9788 | val_precision: 0.7688 | val_recall: 0.7688
+ 29%|██▉       | 29/100 [58:55<2:19:50, 118.18s/it][0mEpoch: 30
+	|AE_train_loss: 0.0091 | AE_val_loss: 0.0100
+[0mEpoch: 30
+	|train_loss: 1.6832
+	|train_acc: 0.4623 | train_f1: 0.4623 | train_auroc: 0.7435 | train_precision: 0.4623 | train_recall: 0.4623
+	|val_loss: 0.9375 
+	|val_acc: 0.8007 | val_f1: 0.8007 | val_auroc: 0.9824 | val_precision: 0.8007 | val_recall: 0.8007
+[32mAE Val Loss Improved (0.0102 ---> 0.0100)
+[0m
+ 30%|███       | 30/100 [1:01:03<2:21:06, 120.95s/it][0mEpoch: 31
+	|AE_train_loss: 0.0089 | AE_val_loss: 0.0098
+[0mEpoch: 31
+	|train_loss: 1.6994
+	|train_acc: 0.4580 | train_f1: 0.4580 | train_auroc: 0.7350 | train_precision: 0.4580 | train_recall: 0.4580
+	|val_loss: 0.9932 
+	|val_acc: 0.7917 | val_f1: 0.7917 | val_auroc: 0.9741 | val_precision: 0.7917 | val_recall: 0.7917
+[32mAE Val Loss Improved (0.0100 ---> 0.0098)
+[0m
+ 31%|███       | 31/100 [1:03:09<2:21:04, 122.67s/it][0mEpoch: 32
+	|AE_train_loss: 0.0089 | AE_val_loss: 0.0102
+[0mEpoch: 32
+	|train_loss: 1.6768
+	|train_acc: 0.4606 | train_f1: 0.4606 | train_auroc: 0.7467 | train_precision: 0.4606 | train_recall: 0.4606
+	|val_loss: 0.9616 
+	|val_acc: 0.7986 | val_f1: 0.7986 | val_auroc: 0.9817 | val_precision: 0.7986 | val_recall: 0.7986
+ 32%|███▏      | 32/100 [1:05:00<2:15:03, 119.17s/it][0mEpoch: 33
+	|AE_train_loss: 0.0087 | AE_val_loss: 0.0101
+[0mEpoch: 33
+	|train_loss: 1.6751
+	|train_acc: 0.4648 | train_f1: 0.4648 | train_auroc: 0.7450 | train_precision: 0.4648 | train_recall: 0.4648
+	|val_loss: 0.9501 
+	|val_acc: 0.7993 | val_f1: 0.7993 | val_auroc: 0.9831 | val_precision: 0.7993 | val_recall: 0.7993
+ 33%|███▎      | 33/100 [1:06:53<2:10:48, 117.14s/it][0mEpoch: 34
+	|AE_train_loss: 0.0087 | AE_val_loss: 0.0097
+[0mEpoch: 34
+	|train_loss: 1.6794
+	|train_acc: 0.4672 | train_f1: 0.4672 | train_auroc: 0.7449 | train_precision: 0.4672 | train_recall: 0.4672
+	|val_loss: 0.9962 
+	|val_acc: 0.7993 | val_f1: 0.7993 | val_auroc: 0.9803 | val_precision: 0.7993 | val_recall: 0.7993
+[32mAE Val Loss Improved (0.0098 ---> 0.0097)
+[0m
+ 34%|███▍      | 34/100 [1:09:00<2:12:10, 120.16s/it][0mEpoch: 35
+	|AE_train_loss: 0.0087 | AE_val_loss: 0.0096
+[0mEpoch: 35
+	|train_loss: 1.6678
+	|train_acc: 0.4705 | train_f1: 0.4705 | train_auroc: 0.7473 | train_precision: 0.4705 | train_recall: 0.4705
+	|val_loss: 0.9232 
+	|val_acc: 0.8090 | val_f1: 0.8090 | val_auroc: 0.9814 | val_precision: 0.8090 | val_recall: 0.8090
+[32mAE Val Loss Improved (0.0097 ---> 0.0096)
+[0m
+[32mCL val Accuracy Improved (0.8035 ---> 0.8090)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+ 35%|███▌      | 35/100 [1:11:10<2:13:16, 123.03s/it][0mEpoch: 36
+	|AE_train_loss: 0.0086 | AE_val_loss: 0.0092
+[0mEpoch: 36
+	|train_loss: 1.6823
+	|train_acc: 0.4615 | train_f1: 0.4615 | train_auroc: 0.7439 | train_precision: 0.4615 | train_recall: 0.4615
+	|val_loss: 0.9310 
+	|val_acc: 0.8083 | val_f1: 0.8083 | val_auroc: 0.9826 | val_precision: 0.8083 | val_recall: 0.8083
+[32mAE Val Loss Improved (0.0096 ---> 0.0092)
+[0m
+ 36%|███▌      | 36/100 [1:13:16<2:12:26, 124.17s/it][0mEpoch: 37
+	|AE_train_loss: 0.0085 | AE_val_loss: 0.0094
+[0mEpoch: 37
+	|train_loss: 1.6870
+	|train_acc: 0.4637 | train_f1: 0.4637 | train_auroc: 0.7404 | train_precision: 0.4637 | train_recall: 0.4637
+	|val_loss: 0.9444 
+	|val_acc: 0.8076 | val_f1: 0.8076 | val_auroc: 0.9813 | val_precision: 0.8076 | val_recall: 0.8076
+ 37%|███▋      | 37/100 [1:15:08<2:06:26, 120.42s/it][0mEpoch: 38
+	|AE_train_loss: 0.0085 | AE_val_loss: 0.0092
+[0mEpoch: 38
+	|train_loss: 1.6823
+	|train_acc: 0.4575 | train_f1: 0.4575 | train_auroc: 0.7441 | train_precision: 0.4575 | train_recall: 0.4575
+	|val_loss: 0.9296 
+	|val_acc: 0.8139 | val_f1: 0.8139 | val_auroc: 0.9804 | val_precision: 0.8139 | val_recall: 0.8139
+[32mCL val Accuracy Improved (0.8090 ---> 0.8139)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+ 38%|███▊      | 38/100 [1:16:59<2:01:36, 117.69s/it][0mEpoch: 39
+	|AE_train_loss: 0.0084 | AE_val_loss: 0.0091
+[0mEpoch: 39
+	|train_loss: 1.6882
+	|train_acc: 0.4583 | train_f1: 0.4583 | train_auroc: 0.7418 | train_precision: 0.4583 | train_recall: 0.4583
+	|val_loss: 0.9264 
+	|val_acc: 0.8285 | val_f1: 0.8285 | val_auroc: 0.9821 | val_precision: 0.8285 | val_recall: 0.8285
+[32mAE Val Loss Improved (0.0092 ---> 0.0091)
+[0m
+[32mCL val Accuracy Improved (0.8139 ---> 0.8285)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+ 39%|███▉      | 39/100 [1:19:08<2:03:00, 120.99s/it][0mEpoch: 40
+	|AE_train_loss: 0.0084 | AE_val_loss: 0.0091
+[0mEpoch: 40
+	|train_loss: 1.6859
+	|train_acc: 0.4615 | train_f1: 0.4615 | train_auroc: 0.7405 | train_precision: 0.4615 | train_recall: 0.4615
+	|val_loss: 0.9373 
+	|val_acc: 0.8125 | val_f1: 0.8125 | val_auroc: 0.9826 | val_precision: 0.8125 | val_recall: 0.8125
+[32mAE Val Loss Improved (0.0091 ---> 0.0091)
+[0m
+ 40%|████      | 40/100 [1:21:18<2:03:35, 123.60s/it][0mEpoch: 41
+	|AE_train_loss: 0.0084 | AE_val_loss: 0.0090
+[0mEpoch: 41
+	|train_loss: 1.6593
+	|train_acc: 0.4764 | train_f1: 0.4764 | train_auroc: 0.7520 | train_precision: 0.4764 | train_recall: 0.4764
+	|val_loss: 0.9345 
+	|val_acc: 0.8201 | val_f1: 0.8201 | val_auroc: 0.9833 | val_precision: 0.8201 | val_recall: 0.8201
+[32mAE Val Loss Improved (0.0091 ---> 0.0090)
+[0m
+ 41%|████      | 41/100 [1:23:25<2:02:45, 124.83s/it][0mEpoch: 42
+	|AE_train_loss: 0.0083 | AE_val_loss: 0.0089
+[0mEpoch: 42
+	|train_loss: 1.6783
+	|train_acc: 0.4668 | train_f1: 0.4668 | train_auroc: 0.7427 | train_precision: 0.4668 | train_recall: 0.4668
+	|val_loss: 0.9225 
+	|val_acc: 0.8243 | val_f1: 0.8243 | val_auroc: 0.9836 | val_precision: 0.8243 | val_recall: 0.8243
+[32mAE Val Loss Improved (0.0090 ---> 0.0089)
+[0m
+ 42%|████▏     | 42/100 [1:25:35<2:01:59, 126.20s/it][0mEpoch: 43
+	|AE_train_loss: 0.0083 | AE_val_loss: 0.0089
+[0mEpoch: 43
+	|train_loss: 1.6828
+	|train_acc: 0.4639 | train_f1: 0.4639 | train_auroc: 0.7417 | train_precision: 0.4639 | train_recall: 0.4639
+	|val_loss: 0.9865 
+	|val_acc: 0.7979 | val_f1: 0.7979 | val_auroc: 0.9817 | val_precision: 0.7979 | val_recall: 0.7979
+[32mAE Val Loss Improved (0.0089 ---> 0.0089)
+[0m
+ 43%|████▎     | 43/100 [1:27:42<2:00:15, 126.58s/it][0mEpoch: 44
+	|AE_train_loss: 0.0082 | AE_val_loss: 0.0091
+[0mEpoch: 44
+	|train_loss: 1.6872
+	|train_acc: 0.4622 | train_f1: 0.4622 | train_auroc: 0.7397 | train_precision: 0.4622 | train_recall: 0.4622
+	|val_loss: 0.9219 
+	|val_acc: 0.8285 | val_f1: 0.8285 | val_auroc: 0.9838 | val_precision: 0.8285 | val_recall: 0.8285
+ 44%|████▍     | 44/100 [1:29:38<1:55:01, 123.23s/it][0mEpoch: 45
+	|AE_train_loss: 0.0083 | AE_val_loss: 0.0087
+[0mEpoch: 45
+	|train_loss: 1.6624
+	|train_acc: 0.4774 | train_f1: 0.4774 | train_auroc: 0.7471 | train_precision: 0.4774 | train_recall: 0.4774
+	|val_loss: 0.8956 
+	|val_acc: 0.8444 | val_f1: 0.8444 | val_auroc: 0.9844 | val_precision: 0.8444 | val_recall: 0.8444
+[32mAE Val Loss Improved (0.0089 ---> 0.0087)
+[0m
+[32mCL val Accuracy Improved (0.8285 ---> 0.8444)
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/CL_100_epochs_4fold.pth
+[INFO] Saving model to: /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[SUCCESS] Model saved to /kaggle/working/ssr_leak/ckpt/C1_kvasir_f4/kvasir/simple_NN_convAE/model_weights/AE_100_epochs_4fold.pth
+[0m
+ 45%|████▌     | 45/100 [1:31:46<1:54:23, 124.79s/it][0mEpoch: 46
+	|AE_train_loss: 0.0080 | AE_val_loss: 0.0087
+[0mEpoch: 46
+	|train_loss: 1.6579
+	|train_acc: 0.4825 | train_f1: 0.4825 | train_auroc: 0.7462 | train_precision: 0.4825 | train_recall: 0.4825
+	|val_loss: 0.9408 
+	|val_acc: 0.8042 | val_f1: 0.8042 | val_auroc: 0.9798 | val_precision: 0.8042 | val_recall: 0.8042
+[32mAE Val Loss Improved (0.0087 ---> 0.0087)
+[0m
+ 46%|████▌     | 46/100 [1:33:55<1:53:30, 126.12s/it][0mEpoch: 47
+	|AE_train_loss: 0.0081 | AE_val_loss: 0.0089
+[0mEpoch: 47
+	|train_loss: 1.6738
+	|train_acc: 0.4719 | train_f1: 0.4719 | train_auroc: 0.7429 | train_precision: 0.4719 | train_recall: 0.4719
+	|val_loss: 0.9373 
+	|val_acc: 0.8167 | val_f1: 0.8167 | val_auroc: 0.9810 | val_precision: 0.8167 | val_recall: 0.8167
+ 47%|████▋     | 47/100 [1:35:45<1:47:00, 121.14s/it][0mEpoch: 48
+	|AE_train_loss: 0.0080 | AE_val_loss: 0.0089
+[0mEpoch: 48
+	|train_loss: 1.6629
+	|train_acc: 0.4757 | train_f1: 0.4757 | train_auroc: 0.7481 | train_precision: 0.4757 | train_recall: 0.4757
+	|val_loss: 0.9305 
+	|val_acc: 0.8083 | val_f1: 0.8083 | val_auroc: 0.9804 | val_precision: 0.8083 | val_recall: 0.8083
+ 48%|████▊     | 48/100 [1:37:40<1:43:23, 119.29s/it][0mEpoch: 49
+	|AE_train_loss: 0.0081 | AE_val_loss: 0.0089
+[0mEpoch: 49
+	|train_loss: 1.6756
+	|train_acc: 0.4714 | train_f1: 0.4714 | train_auroc: 0.7431 | train_precision: 0.4714 | train_recall: 0.4714
+	|val_loss: 0.9728 
+	|val_acc: 0.8069 | val_f1: 0.8069 | val_auroc: 0.9807 | val_precision: 0.8069 | val_recall: 0.8069
+ 49%|████▉     | 49/100 [1:39:30<1:39:10, 116.67s/it][0mEpoch: 50
+	|AE_train_loss: 0.0081 | AE_val_loss: 0.0089
+[0mEpoch: 50
+	|train_loss: 1.6669
+	|train_acc: 0.4750 | train_f1: 0.4750 | train_auroc: 0.7453 | train_precision: 0.4750 | train_recall: 0.4750
+	|val_loss: 0.9262 
+	|val_acc: 0.8049 | val_f1: 0.8049 | val_auroc: 0.9825 | val_precision: 0.8049 | val_recall: 0.8049
+ 50%|█████     | 50/100 [1:41:23<1:36:05, 115.32s/it][0mEpoch: 51
+	|AE_train_loss: 0.0080 | AE_val_loss: 0.0089
+[0mEpoch: 51
+	|train_loss: 1.6714
+	|train_acc: 0.4670 | train_f1: 0.4670 | train_auroc: 0.7447 | train_precision: 0.4670 | train_recall: 0.4670
+	|val_loss: 0.9742 
+	|val_acc: 0.8083 | val_f1: 0.8083 | val_auroc: 0.9827 | val_precision: 0.8083 | val_recall: 0.8083
+ 51%|█████     | 51/100 [1:43:16<1:33:42, 114.74s/it][0mEpoch: 52
+	|AE_train_loss: 0.0080 | AE_val_loss: 0.0091
+[0mEpoch: 52
+	|train_loss: 1.6654
+	|train_acc: 0.4797 | train_f1: 0.4797 | train_auroc: 0.7439 | train_precision: 0.4797 | train_recall: 0.4797
+	|val_loss: 0.9290 
+	|val_acc: 0.8181 | val_f1: 0.8181 | val_auroc: 0.9813 | val_precision: 0.8181 | val_recall: 0.8181
+ 52%|█████▏    | 52/100 [1:45:10<1:31:39, 114.57s/it][0mEpoch: 53
+	|AE_train_loss: 0.0079 | AE_val_loss: 0.0084
+[0mEpoch: 53
+	|train_loss: 1.6659
+	|train_acc: 0.4741 | train_f1: 0.4741 | train_auroc: 0.7453 | train_precision: 0.4741 | train_recall: 0.4741
+	|val_loss: 0.9013 
+	|val_acc: 0.8299 | val_f1: 0.8299 | val_auroc: 0.9831 | val_precision: 0.8299 | val_recall: 0.8299
+[32mAE Val Loss Improved (0.0087 ---> 0.0084)
+[0m
+ 53%|█████▎    | 53/100 [1:47:21<1:33:28, 119.33s/it][0mEpoch: 54
+	|AE_train_loss: 0.0079 | AE_val_loss: 0.0086
+[0mEpoch: 54
+	|train_loss: 1.6708
+	|train_acc: 0.4760 | train_f1: 0.4760 | train_auroc: 0.7424 | train_precision: 0.4760 | train_recall: 0.4760
+	|val_loss: 0.9012 
+	|val_acc: 0.8326 | val_f1: 0.8326 | val_auroc: 0.9844 | val_precision: 0.8326 | val_recall: 0.8326
+ 54%|█████▍    | 54/100 [1:49:10<1:29:15, 116.41s/it][0mEpoch: 55
+	|AE_train_loss: 0.0080 | AE_val_loss: 0.0090
+[0mEpoch: 55
+	|train_loss: 1.6710
+	|train_acc: 0.4727 | train_f1: 0.4727 | train_auroc: 0.7432 | train_precision: 0.4727 | train_recall: 0.4727
+	|val_loss: 0.9219 
+	|val_acc: 0.8181 | val_f1: 0.8181 | val_auroc: 0.9833 | val_precision: 0.8181 | val_recall: 0.8181
+ 55%|█████▌    | 55/100 [1:51:03<1:26:24, 115.22s/it][0mEpoch: 56
+	|AE_train_loss: 0.0080 | AE_val_loss: 0.0086
+[0mEpoch: 56
+	|train_loss: 1.6802
+	|train_acc: 0.4714 | train_f1: 0.4714 | train_auroc: 0.7400 | train_precision: 0.4714 | train_recall: 0.4714
+	|val_loss: 0.9191 
+	|val_acc: 0.8250 | val_f1: 0.8250 | val_auroc: 0.9823 | val_precision: 0.8250 | val_recall: 0.8250
+[36mCL learning rate decreased: 0.0001 -> 5e-05
+alpha increased: 4.859118461608887
+[0m
+ 56%|█████▌    | 56/100 [1:52:52<1:23:14, 113.52s/it][0mEpoch: 57
+	|AE_train_loss: 0.0073 | AE_val_loss: 0.0081
+[0mEpoch: 57
+	|train_loss: 1.6785
+	|train_acc: 0.4729 | train_f1: 0.4729 | train_auroc: 0.7408 | train_precision: 0.4729 | train_recall: 0.4729
+	|val_loss: 0.9047 
+	|val_acc: 0.8299 | val_f1: 0.8299 | val_auroc: 0.9824 | val_precision: 0.8299 | val_recall: 0.8299
+[32mAE Val Loss Improved (0.0084 ---> 0.0081)
+[0m
+ 57%|█████▋    | 57/100 [1:55:01<1:24:36, 118.06s/it][0mEpoch: 58
+	|AE_train_loss: 0.0073 | AE_val_loss: 0.0080
+[0mEpoch: 58
+	|train_loss: 1.6840
+	|train_acc: 0.4668 | train_f1: 0.4668 | train_auroc: 0.7375 | train_precision: 0.4668 | train_recall: 0.4668
+	|val_loss: 0.9053 
+	|val_acc: 0.8306 | val_f1: 0.8306 | val_auroc: 0.9842 | val_precision: 0.8306 | val_recall: 0.8306
+[32mAE Val Loss Improved (0.0081 ---> 0.0080)
+[0m
+ 58%|█████▊    | 58/100 [1:57:10<1:24:52, 121.26s/it][0mEpoch: 59
+	|AE_train_loss: 0.0075 | AE_val_loss: 0.0081
+[0mEpoch: 59
+	|train_loss: 1.6619
+	|train_acc: 0.4797 | train_f1: 0.4797 | train_auroc: 0.7453 | train_precision: 0.4797 | train_recall: 0.4797
+	|val_loss: 0.9035 
+	|val_acc: 0.8326 | val_f1: 0.8326 | val_auroc: 0.9824 | val_precision: 0.8326 | val_recall: 0.8326
+ 59%|█████▉    | 59/100 [1:59:02<1:20:58, 118.50s/it][0mEpoch: 60
+	|AE_train_loss: 0.0077 | AE_val_loss: 0.0085
+[0mEpoch: 60
+	|train_loss: 1.6645
+	|train_acc: 0.4769 | train_f1: 0.4769 | train_auroc: 0.7438 | train_precision: 0.4769 | train_recall: 0.4769
+	|val_loss: 0.8915 
+	|val_acc: 0.8229 | val_f1: 0.8229 | val_auroc: 0.9842 | val_precision: 0.8229 | val_recall: 0.8229
+ 60%|██████    | 60/100 [2:00:55<1:17:58, 116.97s/it][0mEpoch: 61
+	|AE_train_loss: 0.0079 | AE_val_loss: 0.0088
+[0mEpoch: 61
+	|train_loss: 1.6654
+	|train_acc: 0.4762 | train_f1: 0.4762 | train_auroc: 0.7436 | train_precision: 0.4762 | train_recall: 0.4762
+	|val_loss: 0.9126 
+	|val_acc: 0.8285 | val_f1: 0.8285 | val_auroc: 0.9839 | val_precision: 0.8285 | val_recall: 0.8285
+ 61%|██████    | 61/100 [2:02:46<1:14:52, 115.20s/it][0mEpoch: 62
+	|AE_train_loss: 0.0081 | AE_val_loss: 0.0086
+[0mEpoch: 62
+	|train_loss: 1.6655
+	|train_acc: 0.4745 | train_f1: 0.4745 | train_auroc: 0.7433 | train_precision: 0.4745 | train_recall: 0.4745
+	|val_loss: 0.8951 
+	|val_acc: 0.8104 | val_f1: 0.8104 | val_auroc: 0.9803 | val_precision: 0.8104 | val_recall: 0.8104
+ 62%|██████▏   | 62/100 [2:04:35<1:11:45, 113.30s/it][0mEpoch: 63
+	|AE_train_loss: 0.0083 | AE_val_loss: 0.0088
+[0mEpoch: 63
+	|train_loss: 1.6822
+	|train_acc: 0.4681 | train_f1: 0.4681 | train_auroc: 0.7397 | train_precision: 0.4681 | train_recall: 0.4681
+	|val_loss: 0.8851 
+	|val_acc: 0.8382 | val_f1: 0.8382 | val_auroc: 0.9860 | val_precision: 0.8382 | val_recall: 0.8382
+ 63%|██████▎   | 63/100 [2:06:27<1:09:35, 112.85s/it][0mEpoch: 64
+	|AE_train_loss: 0.0086 | AE_val_loss: 0.0093
+[0mEpoch: 64
+	|train_loss: 1.6622
+	|train_acc: 0.4766 | train_f1: 0.4766 | train_auroc: 0.7456 | train_precision: 0.4766 | train_recall: 0.4766
+	|val_loss: 0.9041 
+	|val_acc: 0.8271 | val_f1: 0.8271 | val_auroc: 0.9846 | val_precision: 0.8271 | val_recall: 0.8271
+ 64%|██████▍   | 64/100 [2:08:16<1:07:04, 111.78s/it][0mEpoch: 65
+	|AE_train_loss: 0.0088 | AE_val_loss: 0.0099
+[0mEpoch: 65
+	|train_loss: 1.6630
+	|train_acc: 0.4771 | train_f1: 0.4771 | train_auroc: 0.7444 | train_precision: 0.4771 | train_recall: 0.4771
+	|val_loss: 0.8924 
+	|val_acc: 0.8257 | val_f1: 0.8257 | val_auroc: 0.9836 | val_precision: 0.8257 | val_recall: 0.8257
+[33mEarly stopping at epoch 64
+ 64%|██████▍   | 64/100 [2:10:06<1:13:11, 121.98s/it]
+[dump_preds] 800 test images -> /kaggle/working/ssr_leak/preds/C1_kvasir_f4.csv
+[32m[INFO] Final Val Results:
+Best CL Epoch: 44
+	|Best CL ACC: 0.8444
+Best AE Epoch: 57
+	|Best AE Loss: 0.0080
+[32m[INFO] Final Test Results:
+AE_test_loss: 0.0099
+test_loss: 0.8973
+test_acc: 0.8087
+test_f1: 0.8087
+test_auroc: 0.9831
+test_precision: 0.8087
+test_recall: 0.8087
+[0m
+Average performance across folds for simpleNN_convAE:
+AE_test_loss: 0.0099 ± 0.0000
+test_loss: 0.8973 ± 0.0000
+test_acc: 0.8087 ± 0.0000
+test_f1: 0.8087 ± 0.0000
+test_auroc: 0.9831 ± 0.0000
+test_precision: 0.8087 ± 0.0000
+test_recall: 0.8087 ± 0.0000

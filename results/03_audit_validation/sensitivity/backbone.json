@@ -1,0 +1,59 @@
+{
+  "candidate_floor": 0.7909137010574341,
+  "n_candidates": 1173578,
+  "s_low_matched": 0.8219565749168396,
+  "s_high_matched": 0.9364259243011475,
+  "resnet50_count_matched": {
+    "thresholds": [
+      0.8219565749168396,
+      0.9364259243011475
+    ],
+    "edges": 10780,
+    "edge_jaccard": 0.7206160942261758,
+    "ari_vs_dinov2": 0.9082760840677723,
+    "spearman_per_class_overlap": 0.9761904761904763,
+    "spearman_p": 3.3143960262001043e-05,
+    "groups": 13667,
+    "kv2_images_in_multi": 232,
+    "hk_images_in_multi": 1900,
+    "largest_group": 208,
+    "kv2_with_hk_partner": 3193,
+    "one_to_one_pairs": 3120,
+    "hk8_overlap_pct": 41.6298675230831,
+    "hk8_strict": 4362,
+    "conflicting_groups": 101,
+    "leak_kv2": 2.3127970606629145,
+    "leak_hk23": 17.388900763399068,
+    "leak_pooled": 33.738320977701385,
+    "agree_esophagitis": 80.31358885017421,
+    "agree_zline": 95.57069846678023,
+    "leak_hk_official2": 16.76044965163371
+  },
+  "resnet50_same_thresholds": {
+    "thresholds": [
+      0.9,
+      0.97
+    ],
+    "edges": 6297,
+    "edge_jaccard": 0.6140678799803246,
+    "ari_vs_dinov2": 0.6484725922922605,
+    "spearman_per_class_overlap": 0.9047619047619048,
+    "spearman_p": 0.0020082755054294677,
+    "groups": 15284,
+    "kv2_images_in_multi": 91,
+    "hk_images_in_multi": 1752,
+    "largest_group": 131,
+    "kv2_with_hk_partner": 1819,
+    "one_to_one_pairs": 1797,
+    "hk8_overlap_pct": 23.60497792051385,
+    "hk8_strict": 5709,
+    "conflicting_groups": 58,
+    "leak_kv2": 0.8126250781738587,
+    "leak_hk23": 16.028877929155794,
+    "leak_pooled": 18.575530522883938,
+    "agree_esophagitis": 81.73719376391982,
+    "agree_zline": 94.60916442048517,
+    "leak_hk_official2": 15.362850002491246
+  },
+  "auroc_resnet_accepted_vs_random_same_class": 0.9971226058771552
+}

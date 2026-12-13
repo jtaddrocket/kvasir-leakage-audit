@@ -1,0 +1,109 @@
+{
+  "run": "hk23_grouped__resnet50__f1",
+  "model": "resnet50",
+  "n_params": 23555159,
+  "n_trainable": 23555159,
+  "best_epoch": 27,
+  "best_val_macro_f1": 0.6427605217924731,
+  "train_seconds": 1035.5026211738586,
+  "sizes": {
+    "train": 7641,
+    "val": 761,
+    "test": 2260
+  },
+  "classes": [
+    "barretts",
+    "barretts-short-segment",
+    "bbps-0-1",
+    "bbps-2-3",
+    "cecum",
+    "dyed-lifted-polyps",
+    "dyed-resection-margins",
+    "esophagitis-a",
+    "esophagitis-b-d",
+    "hemorrhoids",
+    "ileum",
+    "impacted-stool",
+    "polyps",
+    "pylorus",
+    "retroflex-rectum",
+    "retroflex-stomach",
+    "ulcerative-colitis-grade-0-1",
+    "ulcerative-colitis-grade-1",
+    "ulcerative-colitis-grade-1-2",
+    "ulcerative-colitis-grade-2",
+    "ulcerative-colitis-grade-2-3",
+    "ulcerative-colitis-grade-3",
+    "z-line"
+  ],
+  "recipe": {
+    "img_size": 224,
+    "epochs": 30,
+    "batch_size": 64,
+    "warmup_epochs": 1,
+    "amp": true,
+    "scale": [
+      0.6,
+      1.0
+    ],
+    "ratio": [
+      0.75,
+      1.3333333333333333
+    ],
+    "rotation": 20.0,
+    "hflip": 0.5,
+    "vflip": 0.5,
+    "brightness": 0.15,
+    "contrast": 0.15,
+    "label_smoothing": 0.0,
+    "grad_clip": 1.0,
+    "num_workers": 2
+  },
+  "seed": 42,
+  "pretrained": true,
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "timm": "1.0.30",
+    "cuda": "13.0",
+    "gpus": [
+      "Tesla T4"
+    ]
+  },
+  "test": {
+    "n": 2260,
+    "macro_f1": 0.6635041721853198,
+    "accuracy": 0.9097345132743363,
+    "balanced_accuracy": 0.6561912473414293,
+    "per_class_recall": {
+      "0": 0.2727272727272727,
+      "1": 0.18181818181818182,
+      "2": 0.9838709677419355,
+      "3": 0.9973821989528796,
+      "4": 0.9798994974874372,
+      "5": 0.964824120603015,
+      "6": 0.9396984924623115,
+      "7": 0.4533333333333333,
+      "8": 0.65,
+      "10": 0.0,
+      "11": 1.0,
+      "12": 0.9901477832512315,
+      "13": 0.995049504950495,
+      "14": 0.9367088607594937,
+      "15": 0.9868421052631579,
+      "16": 0.4,
+      "17": 0.4117647058823529,
+      "18": 0.0,
+      "19": 0.7011494252873564,
+      "20": 0.0,
+      "21": 0.6666666666666666,
+      "22": 0.9243243243243243
+    }
+  }
+}

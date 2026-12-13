@@ -1,0 +1,962 @@
+[
+ {
+  "run": "kv2_random__resnet50__f0",
+  "protocol": "kv2_random",
+  "model": "resnet50",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__efficientnet_b0__f0",
+  "protocol": "kv2_random",
+  "model": "efficientnet_b0",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__convnext_tiny__f0",
+  "protocol": "kv2_random",
+  "model": "convnext_tiny",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__dinov2_s14_lora__f0",
+  "protocol": "kv2_random",
+  "model": "dinov2_s14_lora",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__resnet50__f0",
+  "protocol": "kv2_grouped",
+  "model": "resnet50",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__efficientnet_b0__f0",
+  "protocol": "kv2_grouped",
+  "model": "efficientnet_b0",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__convnext_tiny__f0",
+  "protocol": "kv2_grouped",
+  "model": "convnext_tiny",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__dinov2_s14_lora__f0",
+  "protocol": "kv2_grouped",
+  "model": "dinov2_s14_lora",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "hk23_random__resnet50__f0",
+  "protocol": "hk23_random",
+  "model": "resnet50",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__efficientnet_b0__f0",
+  "protocol": "hk23_random",
+  "model": "efficientnet_b0",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__convnext_tiny__f0",
+  "protocol": "hk23_random",
+  "model": "convnext_tiny",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__dinov2_s14_lora__f0",
+  "protocol": "hk23_random",
+  "model": "dinov2_s14_lora",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__resnet50__f0",
+  "protocol": "hk23_grouped",
+  "model": "resnet50",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__efficientnet_b0__f0",
+  "protocol": "hk23_grouped",
+  "model": "efficientnet_b0",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__convnext_tiny__f0",
+  "protocol": "hk23_grouped",
+  "model": "convnext_tiny",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__dinov2_s14_lora__f0",
+  "protocol": "hk23_grouped",
+  "model": "dinov2_s14_lora",
+  "fold": 0,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold0.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "kv2_random__resnet50__f1",
+  "protocol": "kv2_random",
+  "model": "resnet50",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__efficientnet_b0__f1",
+  "protocol": "kv2_random",
+  "model": "efficientnet_b0",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__convnext_tiny__f1",
+  "protocol": "kv2_random",
+  "model": "convnext_tiny",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__dinov2_s14_lora__f1",
+  "protocol": "kv2_random",
+  "model": "dinov2_s14_lora",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__resnet50__f1",
+  "protocol": "kv2_grouped",
+  "model": "resnet50",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__efficientnet_b0__f1",
+  "protocol": "kv2_grouped",
+  "model": "efficientnet_b0",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__convnext_tiny__f1",
+  "protocol": "kv2_grouped",
+  "model": "convnext_tiny",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__dinov2_s14_lora__f1",
+  "protocol": "kv2_grouped",
+  "model": "dinov2_s14_lora",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "hk23_random__resnet50__f1",
+  "protocol": "hk23_random",
+  "model": "resnet50",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__efficientnet_b0__f1",
+  "protocol": "hk23_random",
+  "model": "efficientnet_b0",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__convnext_tiny__f1",
+  "protocol": "hk23_random",
+  "model": "convnext_tiny",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__dinov2_s14_lora__f1",
+  "protocol": "hk23_random",
+  "model": "dinov2_s14_lora",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__resnet50__f1",
+  "protocol": "hk23_grouped",
+  "model": "resnet50",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__efficientnet_b0__f1",
+  "protocol": "hk23_grouped",
+  "model": "efficientnet_b0",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__convnext_tiny__f1",
+  "protocol": "hk23_grouped",
+  "model": "convnext_tiny",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__dinov2_s14_lora__f1",
+  "protocol": "hk23_grouped",
+  "model": "dinov2_s14_lora",
+  "fold": 1,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold1.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "kv2_random__resnet50__f2",
+  "protocol": "kv2_random",
+  "model": "resnet50",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__efficientnet_b0__f2",
+  "protocol": "kv2_random",
+  "model": "efficientnet_b0",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__convnext_tiny__f2",
+  "protocol": "kv2_random",
+  "model": "convnext_tiny",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__dinov2_s14_lora__f2",
+  "protocol": "kv2_random",
+  "model": "dinov2_s14_lora",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__resnet50__f2",
+  "protocol": "kv2_grouped",
+  "model": "resnet50",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__efficientnet_b0__f2",
+  "protocol": "kv2_grouped",
+  "model": "efficientnet_b0",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__convnext_tiny__f2",
+  "protocol": "kv2_grouped",
+  "model": "convnext_tiny",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__dinov2_s14_lora__f2",
+  "protocol": "kv2_grouped",
+  "model": "dinov2_s14_lora",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "hk23_random__resnet50__f2",
+  "protocol": "hk23_random",
+  "model": "resnet50",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__efficientnet_b0__f2",
+  "protocol": "hk23_random",
+  "model": "efficientnet_b0",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__convnext_tiny__f2",
+  "protocol": "hk23_random",
+  "model": "convnext_tiny",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__dinov2_s14_lora__f2",
+  "protocol": "hk23_random",
+  "model": "dinov2_s14_lora",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__resnet50__f2",
+  "protocol": "hk23_grouped",
+  "model": "resnet50",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__efficientnet_b0__f2",
+  "protocol": "hk23_grouped",
+  "model": "efficientnet_b0",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__convnext_tiny__f2",
+  "protocol": "hk23_grouped",
+  "model": "convnext_tiny",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__dinov2_s14_lora__f2",
+  "protocol": "hk23_grouped",
+  "model": "dinov2_s14_lora",
+  "fold": 2,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold2.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "kv2_random__resnet50__f3",
+  "protocol": "kv2_random",
+  "model": "resnet50",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__efficientnet_b0__f3",
+  "protocol": "kv2_random",
+  "model": "efficientnet_b0",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__convnext_tiny__f3",
+  "protocol": "kv2_random",
+  "model": "convnext_tiny",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__dinov2_s14_lora__f3",
+  "protocol": "kv2_random",
+  "model": "dinov2_s14_lora",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__resnet50__f3",
+  "protocol": "kv2_grouped",
+  "model": "resnet50",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__efficientnet_b0__f3",
+  "protocol": "kv2_grouped",
+  "model": "efficientnet_b0",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__convnext_tiny__f3",
+  "protocol": "kv2_grouped",
+  "model": "convnext_tiny",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__dinov2_s14_lora__f3",
+  "protocol": "kv2_grouped",
+  "model": "dinov2_s14_lora",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "hk23_random__resnet50__f3",
+  "protocol": "hk23_random",
+  "model": "resnet50",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__efficientnet_b0__f3",
+  "protocol": "hk23_random",
+  "model": "efficientnet_b0",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__convnext_tiny__f3",
+  "protocol": "hk23_random",
+  "model": "convnext_tiny",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__dinov2_s14_lora__f3",
+  "protocol": "hk23_random",
+  "model": "dinov2_s14_lora",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__resnet50__f3",
+  "protocol": "hk23_grouped",
+  "model": "resnet50",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__efficientnet_b0__f3",
+  "protocol": "hk23_grouped",
+  "model": "efficientnet_b0",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__convnext_tiny__f3",
+  "protocol": "hk23_grouped",
+  "model": "convnext_tiny",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__dinov2_s14_lora__f3",
+  "protocol": "hk23_grouped",
+  "model": "dinov2_s14_lora",
+  "fold": 3,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold3.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "kv2_random__resnet50__f4",
+  "protocol": "kv2_random",
+  "model": "resnet50",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__efficientnet_b0__f4",
+  "protocol": "kv2_random",
+  "model": "efficientnet_b0",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__convnext_tiny__f4",
+  "protocol": "kv2_random",
+  "model": "convnext_tiny",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_random__dinov2_s14_lora__f4",
+  "protocol": "kv2_random",
+  "model": "dinov2_s14_lora",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_random_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__resnet50__f4",
+  "protocol": "kv2_grouped",
+  "model": "resnet50",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__efficientnet_b0__f4",
+  "protocol": "kv2_grouped",
+  "model": "efficientnet_b0",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__convnext_tiny__f4",
+  "protocol": "kv2_grouped",
+  "model": "convnext_tiny",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "kv2_grouped__dinov2_s14_lora__f4",
+  "protocol": "kv2_grouped",
+  "model": "dinov2_s14_lora",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/kv2_grouped_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/kv2_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {
+   "hk8": "/kaggle/working/kvleak/splits/hk8_external.csv"
+  }
+ },
+ {
+  "run": "hk23_random__resnet50__f4",
+  "protocol": "hk23_random",
+  "model": "resnet50",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__efficientnet_b0__f4",
+  "protocol": "hk23_random",
+  "model": "efficientnet_b0",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__convnext_tiny__f4",
+  "protocol": "hk23_random",
+  "model": "convnext_tiny",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_random__dinov2_s14_lora__f4",
+  "protocol": "hk23_random",
+  "model": "dinov2_s14_lora",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_random_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_random_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__resnet50__f4",
+  "protocol": "hk23_grouped",
+  "model": "resnet50",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__efficientnet_b0__f4",
+  "protocol": "hk23_grouped",
+  "model": "efficientnet_b0",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__convnext_tiny__f4",
+  "protocol": "hk23_grouped",
+  "model": "convnext_tiny",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ },
+ {
+  "run": "hk23_grouped__dinov2_s14_lora__f4",
+  "protocol": "hk23_grouped",
+  "model": "dinov2_s14_lora",
+  "fold": 4,
+  "seed": 42,
+  "split_csv": "/kaggle/working/kvleak/splits/hk23_grouped_fold4.csv",
+  "classes_json": "/kaggle/working/kvleak/splits/hk23_grouped_classes.json",
+  "cache_file": "/kaggle/working/kvleak/cache/images_256.npy",
+  "external": {}
+ }
+]

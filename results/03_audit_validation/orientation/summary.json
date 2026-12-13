@@ -1,0 +1,9 @@
+{
+  "pairs": 14,
+  "images": 28,
+  "cross_dataset": 11,
+  "by_orientation": {
+    "4": 14
+  },
+  "edges_of_paper_rule": 10110
+}

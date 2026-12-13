@@ -1,0 +1,132 @@
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/kaggle/working/rama_work/src/rama.py:391: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  tl += float(loss)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+[C_effnet_r4] ep 001/50 loss 0.7490 val_F1 60.72 (95s/epoch)
+[C_effnet_r4] ep 002/50 loss 0.3934 val_F1 61.22 (63s/epoch)
+[C_effnet_r4] ep 003/50 loss 0.2985 val_F1 60.35 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 004/50 loss 0.2613 val_F1 64.09 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 005/50 loss 0.2325 val_F1 60.38 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 006/50 loss 0.2167 val_F1 62.08 (62s/epoch)
+[C_effnet_r4] ep 007/50 loss 0.2034 val_F1 59.69 (62s/epoch)
+[C_effnet_r4] ep 008/50 loss 0.1759 val_F1 63.21 (62s/epoch)
+[C_effnet_r4] ep 009/50 loss 0.1687 val_F1 61.33 (62s/epoch)
+[C_effnet_r4] ep 010/50 loss 0.1546 val_F1 62.98 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 011/50 loss 0.1571 val_F1 58.75 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 012/50 loss 0.1430 val_F1 60.55 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 013/50 loss 0.1395 val_F1 60.41 (62s/epoch)
+[C_effnet_r4] ep 014/50 loss 0.1315 val_F1 61.65 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 015/50 loss 0.1176 val_F1 61.91 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 016/50 loss 0.1270 val_F1 63.45 (63s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 017/50 loss 0.1186 val_F1 60.84 (62s/epoch)
+[C_effnet_r4] ep 018/50 loss 0.1155 val_F1 60.61 (62s/epoch)
+[C_effnet_r4] ep 019/50 loss 0.1083 val_F1 63.66 (62s/epoch)
+[C_effnet_r4] ep 020/50 loss 0.1241 val_F1 60.45 (61s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 021/50 loss 0.0893 val_F1 61.73 (62s/epoch)
+[C_effnet_r4] ep 022/50 loss 0.1183 val_F1 61.14 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 023/50 loss 0.0957 val_F1 63.36 (63s/epoch)
+[C_effnet_r4] ep 024/50 loss 0.1030 val_F1 62.33 (62s/epoch)
+[C_effnet_r4] ep 025/50 loss 0.1009 val_F1 61.16 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 026/50 loss 0.0909 val_F1 60.96 (62s/epoch)
+[C_effnet_r4] ep 027/50 loss 0.0964 val_F1 61.30 (61s/epoch)
+[C_effnet_r4] ep 028/50 loss 0.0975 val_F1 63.82 (62s/epoch)
+[C_effnet_r4] ep 029/50 loss 0.0810 val_F1 61.43 (62s/epoch)
+[C_effnet_r4] ep 030/50 loss 0.1014 val_F1 63.09 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 031/50 loss 0.0822 val_F1 60.17 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 032/50 loss 0.0907 val_F1 61.95 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 033/50 loss 0.0823 val_F1 63.72 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 034/50 loss 0.0867 val_F1 61.19 (62s/epoch)
+[C_effnet_r4] ep 035/50 loss 0.0791 val_F1 64.23 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 036/50 loss 0.0788 val_F1 63.09 (62s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 037/50 loss 0.0886 val_F1 62.00 (61s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 038/50 loss 0.0791 val_F1 60.78 (61s/epoch)
+[C_effnet_r4] ep 039/50 loss 0.0842 val_F1 61.31 (61s/epoch)
+[C_effnet_r4] ep 040/50 loss 0.0738 val_F1 58.98 (61s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 041/50 loss 0.0791 val_F1 60.53 (62s/epoch)
+[C_effnet_r4] ep 042/50 loss 0.0871 val_F1 60.85 (61s/epoch)
+[C_effnet_r4] ep 043/50 loss 0.0707 val_F1 59.88 (61s/epoch)
+[C_effnet_r4] ep 044/50 loss 0.0816 val_F1 61.52 (61s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 045/50 loss 0.0766 val_F1 63.49 (61s/epoch)
+[C_effnet_r4] ep 046/50 loss 0.0701 val_F1 62.50 (61s/epoch)
+[C_effnet_r4] ep 047/50 loss 0.0726 val_F1 61.57 (61s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 048/50 loss 0.0811 val_F1 61.37 (61s/epoch)
+/usr/local/lib/python3.13/dist-packages/sklearn/metrics/_classification.py:2524: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+[C_effnet_r4] ep 049/50 loss 0.0658 val_F1 60.74 (61s/epoch)
+[C_effnet_r4] ep 050/50 loss 0.0784 val_F1 60.68 (57s/epoch)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+/usr/local/lib/python3.13/dist-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+[C_effnet_r4] done: test macro-F1 54.27, accuracy 86.23

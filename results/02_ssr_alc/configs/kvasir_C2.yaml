@@ -1,0 +1,37 @@
+global:
+  checkpoints_dir: checkpoints
+  data_path: dataset/kvasir
+  device: auto
+  l_batch_size: 32
+  labeled_dir: labeled
+  name: kvasir
+  num_workers: 1
+  split_csv: splits/kvasir_v2_10fold.csv
+train:
+  ae_lr: 0.0001
+  aes:
+  - convAE
+  - deepConvAE
+  - deepConvAEV1
+  alpha: 1
+  beta: 10
+  cl_lr: 0.0001
+  epochs: 100
+  folds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  gamma: 5
+  num_folds: 10
+  patience: 20
+  pretrained_ae:
+    convAE: /kaggle/working/ssr_leak/ckpt/C2_exp4_pretrain_clean/EXP_4/0/simpleNN_convAE/fold_2/model_weights/AE_100_epochs_2fold.pth
+  seed: 42
+  weight_decay: 1e-5

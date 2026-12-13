@@ -1,0 +1,65 @@
+{
+ "job": {
+  "name": "C_effnet_r3",
+  "protocol": "C",
+  "model": "effnet",
+  "rep": 3,
+  "seed": 2025,
+  "split_csv": "/kaggle/working/rama_work/splits/C_r3.csv",
+  "classes_json": "/kaggle/working/rama_work/splits/classes.json",
+  "cache_file": "/tmp/rama_cache/hk256.npy",
+  "after": []
+ },
+ "best_epoch": 12,
+ "best_val_macro_f1": 62.128766676421776,
+ "train_seconds": 3169.54212141037,
+ "sizes": {
+  "train": 15341,
+  "val": 1663,
+  "test": 1857
+ },
+ "recipe": {
+  "img_size": 224,
+  "batch_size": 16,
+  "amp": true,
+  "num_workers": 4,
+  "effnet": {
+   "epochs": 50,
+   "lr": 0.001,
+   "wd": 0.0001
+  },
+  "effimix": {
+   "epochs": 50,
+   "lr": 0.0001,
+   "wd": 0.0001
+  },
+  "combined": {
+   "epochs": 100,
+   "lr": 0.0001,
+   "wd": 0.0001
+  }
+ },
+ "hp": {
+  "epochs": 50,
+  "lr": 0.001,
+  "wd": 0.0001
+ },
+ "val": {
+  "n": 1663,
+  "macro_f1": 62.128766676421776,
+  "accuracy": 88.45460012026459,
+  "balanced_accuracy": 62.997574225167774,
+  "macro_precision": 62.31380743542836,
+  "macro_recall": 62.997574225167774,
+  "weighted_f1": 88.37069549041644
+ },
+ "test": {
+  "n": 1857,
+  "macro_f1": 57.68596354000969,
+  "accuracy": 83.73721055465805,
+  "balanced_accuracy": 58.05564936256194,
+  "macro_precision": 59.25732620245688,
+  "macro_recall": 58.05564936256194,
+  "weighted_f1": 83.92954877544172
+ }
+}

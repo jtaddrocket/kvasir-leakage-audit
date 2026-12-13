@@ -1,0 +1,7 @@
+subgroup,n,ge3,all4,pct_ge3
+Esophagitis → esophagitis grade A,296,28,17,9.5
+Esophagitis → esophagitis grades B–D,202,2,2,1.0
+Normal Z-line → Z-line,627,32,16,5.1
+Esophagitis → Z-line (disagreement),52,21,16,40.4
+Normal Z-line → esophagitis (disagreement),23,7,6,30.4
+No one-to-one partner,727,83,37,11.4

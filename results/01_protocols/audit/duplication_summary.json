@@ -1,0 +1,29 @@
+{
+  "images_kv2": 7999,
+  "images_hk": 10662,
+  "groups_all": 13560,
+  "kv2_multi_groups": 45,
+  "kv2_images_in_multi": 91,
+  "hk_multi_groups": 201,
+  "hk_images_in_multi": 1814,
+  "largest_group": 214,
+  "groups_both": 3442,
+  "kv2_with_hk_partner": 3464,
+  "one_to_one_pairs": 3415,
+  "hk8": 7473,
+  "hk8_overlap": 3382,
+  "hk8_strict": 4091,
+  "groups_conflicting_label8": 91,
+  "leak_random_kv2": [
+    0.862648530331457,
+    0.20714519777316737
+  ],
+  "leak_random_hk23": [
+    16.57288002610633,
+    0.22534171542010561
+  ],
+  "leak_random_pooled": [
+    35.47695315233091,
+    0.9504279266543739
+  ]
+}

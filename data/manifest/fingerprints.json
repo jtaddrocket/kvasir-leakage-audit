@@ -1,0 +1,33 @@
+{
+  "hyperkvasir": {
+    "files": 10662,
+    "total_bytes": 3934375143,
+    "fingerprint": "9623d16b04214b551ed1531f537a320d10f748fe58578674f2c5db95c22fa03f",
+    "width_range": [
+      332,
+      1920
+    ],
+    "height_range": [
+      352,
+      1079
+    ]
+  },
+  "kvasir_v2": {
+    "files": 8000,
+    "total_bytes": 2522481791,
+    "fingerprint": "264e0b0c0999a5e15642ee0d5ab550063ad182f65f79d2674579b8d4e4d4bc7f",
+    "width_range": [
+      576,
+      1920
+    ],
+    "height_range": [
+      576,
+      1080
+    ]
+  },
+  "sources": {
+    "kvasir_v2": "/kaggle/input/datasets/plhalvorsen/kvasir-v2-a-gastrointestinal-tract-dataset",
+    "hyperkvasir": "/kaggle/input/datasets/kelkalot/the-hyper-kvasir-dataset/labeled-images",
+    "accessed": "2026-12-09"
+  }
+}

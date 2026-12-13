@@ -1,0 +1,24 @@
+{
+  "exp5": {
+    "u_bs": 128,
+    "l_bs": 16,
+    "u_bs_used": 128,
+    "n_gpus": 2,
+    "data_parallel": true,
+    "deviation": false
+  },
+  "exp4": {
+    "u_bs": 256,
+    "l_bs": 32,
+    "u_bs_used": 128,
+    "n_gpus": 2,
+    "data_parallel": true,
+    "deviation": true
+  },
+  "kvasir": {
+    "l_bs": 32,
+    "n_gpus": 1,
+    "data_parallel": false,
+    "deviation": false
+  }
+}

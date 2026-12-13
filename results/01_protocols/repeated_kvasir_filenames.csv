@@ -1,0 +1,3 @@
+path,dataset,label,label8,stem
+/kaggle/input/datasets/plhalvorsen/kvasir-v2-a-gastrointestinal-tract-dataset/dyed-lifted-polyps/dyed-lifted-polyps/2164dff2-d611-4570-8c60-ce88f8b2f7f3.jpg,kvasir_v2,dyed-lifted-polyps,dyed-lifted-polyps,2164dff2-d611-4570-8c60-ce88f8b2f7f3
+/kaggle/input/datasets/plhalvorsen/kvasir-v2-a-gastrointestinal-tract-dataset/dyed-resection-margins/dyed-resection-margins/2164dff2-d611-4570-8c60-ce88f8b2f7f3.jpg,kvasir_v2,dyed-resection-margins,dyed-resection-margins,2164dff2-d611-4570-8c60-ce88f8b2f7f3

@@ -1,0 +1,96 @@
+{
+  "run": "kv2_grouped__convnext_tiny__f1",
+  "model": "convnext_tiny",
+  "n_params": 27826280,
+  "n_trainable": 27826280,
+  "best_epoch": 21,
+  "best_val_macro_f1": 0.949964431081731,
+  "train_seconds": 893.5711612701416,
+  "sizes": {
+    "train": 5755,
+    "val": 639,
+    "test": 1605
+  },
+  "classes": [
+    "dyed-lifted-polyps",
+    "dyed-resection-margins",
+    "esophagitis",
+    "normal-cecum",
+    "normal-pylorus",
+    "normal-z-line",
+    "polyps",
+    "ulcerative-colitis"
+  ],
+  "recipe": {
+    "img_size": 224,
+    "epochs": 30,
+    "batch_size": 64,
+    "warmup_epochs": 1,
+    "amp": true,
+    "scale": [
+      0.6,
+      1.0
+    ],
+    "ratio": [
+      0.75,
+      1.3333333333333333
+    ],
+    "rotation": 20.0,
+    "hflip": 0.5,
+    "vflip": 0.5,
+    "brightness": 0.15,
+    "contrast": 0.15,
+    "label_smoothing": 0.0,
+    "grad_clip": 1.0,
+    "num_workers": 2
+  },
+  "seed": 42,
+  "pretrained": true,
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "timm": "1.0.30",
+    "cuda": "13.0",
+    "gpus": [
+      "Tesla T4"
+    ]
+  },
+  "test": {
+    "n": 1605,
+    "macro_f1": 0.9551650272698468,
+    "accuracy": 0.9551401869158879,
+    "balanced_accuracy": 0.9552225857007811,
+    "per_class_recall": {
+      "0": 0.94,
+      "1": 0.9798994974874372,
+      "2": 0.8663366336633663,
+      "3": 0.995,
+      "4": 1.0,
+      "5": 0.915,
+      "6": 0.9702970297029703,
+      "7": 0.9752475247524752
+    }
+  },
+  "hk8": {
+    "n": 7473,
+    "macro_f1": 0.9670142451233736,
+    "accuracy": 0.9700254248628396,
+    "balanced_accuracy": 0.9680207363975941,
+    "per_class_recall": {
+      "0": 0.9650698602794411,
+      "1": 0.9878665318503539,
+      "2": 0.9215686274509803,
+      "3": 0.9841427155599604,
+      "4": 0.998998998998999,
+      "5": 0.9163090128755365,
+      "6": 0.9737354085603113,
+      "7": 0.9964747356051704
+    }
+  }
+}

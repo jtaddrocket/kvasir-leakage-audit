@@ -1,0 +1,49 @@
+{
+  "n_pairs": 225,
+  "four_cat_agreement": 0.6044444444444445,
+  "four_cat_kappa": 0.34947860832277566,
+  "four_cat_kappa_ci": [
+    0.250423891717906,
+    0.44991610655106806
+  ],
+  "linear_weighted_kappa": 0.4699716788862127,
+  "strict": {
+    "agreement": 0.7466666666666667,
+    "kappa": 0.49841605068637806,
+    "kappa_ci": [
+      0.38193712037285593,
+      0.6083666911423183
+    ],
+    "pabak": 0.4933333333333334,
+    "gwet_ac1": 0.49349341442704536
+  },
+  "broad": {
+    "agreement": 0.8577777777777778,
+    "kappa": 0.4104159842777596,
+    "kappa_ci": [
+      0.25149700598802394,
+      0.5614035087719298
+    ],
+    "pabak": 0.7155555555555555,
+    "gwet_ac1": 0.815028901734104
+  },
+  "disagreement_types": {
+    "D/F": 57,
+    "F/N": 32,
+    "D/N": 0
+  },
+  "rejected_band_misses": {
+    "kvasir_v2/hyperkvasir": {
+      "sum": 49,
+      "size": 50
+    },
+    "within_hyperkvasir": {
+      "sum": 8,
+      "size": 23
+    },
+    "within_kvasir_v2": {
+      "sum": 0,
+      "size": 2
+    }
+  }
+}

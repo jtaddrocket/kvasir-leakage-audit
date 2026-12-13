@@ -1,0 +1,9 @@
+{
+  "n_groups": 25,
+  "n_files": 51,
+  "by_kind": {
+    "hyperkvasir+kvasir_v2": 14,
+    "kvasir_v2": 11
+  },
+  "groups_with_different_labels": 1
+}

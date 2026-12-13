@@ -1,0 +1,14 @@
+{
+  "C1 Kvasir original": {
+    "macro_f1_exact": "83.32 \u00b1 2.82 (SD, ddof=0) | \u00b1 2.98 (ddof=1), n=10",
+    "engine_test_f1": "83.50 \u00b1 2.66 (SD, ddof=0) | \u00b1 2.81 (ddof=1), n=10",
+    "accuracy_exact": "83.50 \u00b1 2.66 (SD, ddof=0) | \u00b1 2.81 (ddof=1), n=10",
+    "engine_test_acc": "83.50 \u00b1 2.66 (SD, ddof=0) | \u00b1 2.81 (ddof=1), n=10"
+  },
+  "C2 Kvasir leakage-controlled": {
+    "macro_f1_exact": "83.42 \u00b1 2.05 (SD, ddof=0) | \u00b1 2.16 (ddof=1), n=10",
+    "engine_test_f1": "83.65 \u00b1 1.91 (SD, ddof=0) | \u00b1 2.01 (ddof=1), n=10",
+    "accuracy_exact": "83.65 \u00b1 1.91 (SD, ddof=0) | \u00b1 2.01 (ddof=1), n=10",
+    "engine_test_acc": "83.65 \u00b1 1.91 (SD, ddof=0) | \u00b1 2.01 (ddof=1), n=10"
+  }
+}

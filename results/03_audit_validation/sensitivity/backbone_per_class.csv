@@ -1,0 +1,4 @@
+,dyed-lifted-polyps,dyed-resection-margins,esophagitis,normal-cecum,normal-pylorus,normal-z-line,polyps,ulcerative-colitis
+dinov2 (paper),33.73,31.55,79.03,40.14,74.97,73.07,14.59,26.2
+resnet50_count_matched,29.54,30.54,73.6,40.44,73.57,66.31,11.48,17.16
+resnet50_same_thresholds,8.68,4.45,58.37,16.15,62.86,41.74,4.57,2.23

@@ -1,0 +1,23 @@
+{
+  "population": {
+    "A_accepted": 10110,
+    "C1_below_s_low": 171,
+    "C2_below_s_high": 6917,
+    "C3_above_h": 1767,
+    "B_large_group": 57444
+  },
+  "bands": {
+    "A_accepted": "accepted edge (rule satisfied)",
+    "B_large_group": "two random members of a group with >= 20 images (tests chaining)",
+    "C1_below_s_low": "h <= 10 and 0.85 <= s < 0.90, different groups",
+    "C2_below_s_high": "h >= 15 and 0.93 <= s < 0.97, different groups",
+    "C3_above_h": "11 <= h <= 14 and 0.90 <= s < 0.97, different groups"
+  },
+  "sizes": {
+    "A_accepted": 100,
+    "B_large_group": 50,
+    "C1_below_s_low": 25,
+    "C2_below_s_high": 25,
+    "C3_above_h": 25
+  }
+}

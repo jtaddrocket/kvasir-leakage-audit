@@ -1,0 +1,7 @@
+# Analysis scripts (analysis/*.py) - CPU only, reproduce every table and figure from results/
+numpy==2.1.3
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.6.1   # pinned: StratifiedGroupKFold output changes between versions
+matplotlib>=3.8
+pillow>=10

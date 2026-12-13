@@ -1,0 +1,1 @@
+{"img_size": 224, "epochs": 30, "batch_size": 64, "warmup_epochs": 1, "amp": true, "scale": [0.6, 1.0], "ratio": [0.75, 1.3333333333333333], "rotation": 20.0, "hflip": 0.5, "vflip": 0.5, "brightness": 0.15, "contrast": 0.15, "label_smoothing": 0.0, "grad_clip": 1.0, "num_workers": 2}

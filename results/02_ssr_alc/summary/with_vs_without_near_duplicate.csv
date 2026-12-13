@@ -1,0 +1,6 @@
+experiment,subset,metric,n_flagged,n_other,flagged,other,diff,ci_lo,ci_hi
+C1 Kvasir transfer: test image has a near-duplicate seen in HyperKvasir pre-training,all,macro_f1,1702,6298,0.7871373774255044,0.8164700634450295,-0.0293326860195251,-0.07189126390901888,0.006109007294425523
+C1 Kvasir transfer: test image has a near-duplicate seen in HyperKvasir pre-training,normal-cecum,accuracy,354,646,0.9689265536723164,0.9411764705882353,0.027750083084081112,0.003168511995968465,0.054276661695707225
+C1 Kvasir transfer: test image has a near-duplicate seen in HyperKvasir pre-training,normal-pylorus,accuracy,621,379,0.9694041867954911,0.9551451187335093,0.01425906806198185,-0.009952377612363459,0.04007415180070796
+C1 Kvasir transfer: test image has a near-duplicate seen in HyperKvasir pre-training,normal-z-line,accuracy,516,484,0.8914728682170543,0.7706611570247934,0.12081171119226086,0.0757415593567814,0.1647314850406816
+C1 Kvasir transfer: test image has a near-duplicate seen in HyperKvasir pre-training,esophagitis,accuracy,78,922,0.5384615384615384,0.7049891540130152,-0.16652761555147677,-0.2846417617945475,-0.05394041810473999

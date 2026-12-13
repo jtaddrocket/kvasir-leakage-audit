@@ -1,0 +1,6 @@
+# Training notebooks (notebooks/*.ipynb) - environment used for the paper (Kaggle, 2x NVIDIA T4)
+-r requirements.txt
+torch==2.11.0
+torchvision==0.26.0
+timm==1.0.30
+opencv-python

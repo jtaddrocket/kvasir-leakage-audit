@@ -1,0 +1,10 @@
+comparison,n_reps,mean_diff,ci_lo,ci_hi,paired_t_p,metric
+A - B,5,34.35,32.38,36.32,1.0899251563703267e-06,test_macro_f1
+A - C,5,35.13,32.55,37.7,2.9019020927055773e-06,test_macro_f1
+B - C,5,0.78,-2.05,3.6,0.4878942571282221,test_macro_f1
+A - B,5,4.38,3.7,5.07,6.033356648655657e-05,test_accuracy
+A - C,5,6.88,4.89,8.88,0.0006669116932635212,test_accuracy
+B - C,5,2.5,0.15,4.84,0.04156333068714588,test_accuracy
+A - B,5,33.93,31.51,36.35,2.588025371451564e-06,test_balanced_accuracy
+A - C,5,34.25,31.4,37.1,4.781053005025848e-06,test_balanced_accuracy
+B - C,5,0.32,-3.4,4.04,0.823281944778501,test_balanced_accuracy

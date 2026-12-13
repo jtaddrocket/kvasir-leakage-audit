@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use the duplicate groups, split files or code, please cite the article."
+title: "Same Image, Two Labels: Auditing Near-Duplicate Leakage, Cross-Dataset Overlap and Label Inconsistency in the Kvasir-v2 and HyperKvasir Endoscopy Benchmarks"
+authors:
+  - family-names: Nguyen
+    given-names: Tien Dat
+    affiliation: "PHENIKAA University"
+  - family-names: Nguyen
+    given-names: Van-Toi
+    affiliation: "PHENIKAA University"
+    email: toi.nguyenvan@phenikaa-uni.edu.vn
+license: MIT
+type: software
